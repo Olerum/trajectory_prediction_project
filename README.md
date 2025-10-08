@@ -1,4 +1,4 @@
-# Fish Trajectory Prediction (Simple LSTM + C++ Visualizer)
+# Fish Trajectory Prediction
 
 This repository contains a simple PyTorch LSTM script (`train_LSTM.py`) for next–frame fish trajectory prediction and a lightweight C++ OpenCV GUI (`trajectory_visualizer.cpp`) to inspect predictions.
 
